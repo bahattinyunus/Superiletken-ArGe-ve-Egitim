@@ -136,3 +136,7 @@ Aşağıdaki tablo, endüstriyel Ar-Ge çalışmalarında en sık kullanılan s�
 ## 📜 Lisans
 
 Bu proje **MIT Lisansı** altında lisanslanmıştır. Detaylar için lisans dosyalarını inceleyebilirsiniz.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
